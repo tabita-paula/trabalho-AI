@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "title": "Passarela Pop — Prévia visual",
+  "description": "Veja uma prévia visual estática de Passarela Pop, um conceito original de moda e desfile em 3D. Esta demonstração não é jogável.",
+  "assets": {
+    "og": "assets/share/og.png",
+    "favicon": "assets/share/favicon.png"
+  }
+}

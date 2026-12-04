@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "groups": {
+    "avatares": {
+      "name": "Avatares",
+      "order": 10
+    },
+    "identidade-visual": {
+      "name": "Identidade visual",
+      "order": 20
+    }
+  },
+  "bundles": {},
+  "assets": {
+    "assets/models/avatar-animado-seamless.glb": {
+      "path": "/manus-storage/public/game/sha256/a5ebc4a5ca562f5a752570eed4de000e4c3bbc91eb48e742b5c7ffe133462f3a.glb",
+      "sha256": "sha256:a5ebc4a5ca562f5a752570eed4de000e4c3bbc91eb48e742b5c7ffe133462f3a",
+      "size": 1059864,
+      "assetType": "model",
+      "groupId": "avatares"
+    },
+    "assets/models/avatar-animado.glb": {
+      "path": "/manus-storage/public/game/sha256/48c0053cfff55ca760be66c583ac0c21ced67f3daa9817a6666c3a3332ac15f1.glb",
+      "sha256": "sha256:48c0053cfff55ca760be66c583ac0c21ced67f3daa9817a6666c3a3332ac15f1",
+      "size": 1059864,
+      "assetType": "model",
+      "groupId": "avatares"
+    },
+    "assets/models/avatar-base.glb": {
+      "path": "/manus-storage/public/game/sha256/00ede3b18c6ec0a6d8451e995dbbce1bfb9773db88be19b4c732814d9e303204.glb",
+      "sha256": "sha256:00ede3b18c6ec0a6d8451e995dbbce1bfb9773db88be19b4c732814d9e303204",
+      "size": 682964,
+      "assetType": "model",
+      "groupId": "avatares"
+    },
+    "assets/models/avatar-rigged.glb": {
+      "path": "/manus-storage/public/game/sha256/23e4e1c9afb13d0b6b82ff1e294bca32818fa5562905e4e58d033862383e9de7.glb",
+      "sha256": "sha256:23e4e1c9afb13d0b6b82ff1e294bca32818fa5562905e4e58d033862383e9de7",
+      "size": 804588,
+      "assetType": "model",
+      "groupId": "avatares"
+    },
+    "assets/share/favicon.png": {
+      "path": "/manus-storage/public/game/sha256/cf7faadd985f20bd90471511b0a836b750797131debee769214475fbb4a91fe0.png",
+      "sha256": "sha256:cf7faadd985f20bd90471511b0a836b750797131debee769214475fbb4a91fe0",
+      "size": 9965,
+      "assetType": "image",
+      "groupId": "identidade-visual"
+    },
+    "assets/share/og.png": {
+      "path": "/manus-storage/public/game/sha256/1b10e3bc51e04c8ad78b9b3a791e37ee268ca5699457bc78bc44072dad8e2c15.png",
+      "sha256": "sha256:1b10e3bc51e04c8ad78b9b3a791e37ee268ca5699457bc78bc44072dad8e2c15",
+      "size": 1052818,
+      "assetType": "image",
+      "groupId": "identidade-visual"
+    }
+  }
+}
