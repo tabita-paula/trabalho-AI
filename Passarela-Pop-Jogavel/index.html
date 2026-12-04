@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f0f4" />
+    <meta name="description" content="Crie seu look, desfile na passarela e veja sua nota em Passarela Pop — um jogo de moda original para navegador." />
+    <title>Passarela Pop — Vista-se para brilhar</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="Passarela 3D e avatar"></canvas>
+    <div id="ui"></div>
+    <div id="loading-screen" class="loading-screen" role="status" aria-live="polite">
+      <img src="/favicon.svg" width="56" height="56" alt="" aria-hidden="true" />
+      <p class="loading-wordmark">PASSARELA <b>POP</b></p>
+      <div class="loading-track" role="progressbar" aria-label="Carregando o jogo">
+        <span></span>
+      </div>
+      <p id="loading-status" class="loading-status">Preparando a passarela…</p>
+      <button id="loading-retry" class="loading-retry" type="button" hidden>Tentar novamente</button>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

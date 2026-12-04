@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "title": "Passarela Pop",
+  "description": "Crie seu look, desfile na passarela e receba uma nota em um jogo 3D de moda casual, original e em português.",
+  "assets": {
+    "og": "assets/share/og.png",
+    "favicon": "assets/share/favicon.png"
+  }
+}
